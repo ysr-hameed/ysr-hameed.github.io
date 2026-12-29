@@ -1,0 +1,1 @@
+import{t as e}from"./src-CZvjR_J_.js";e();
